@@ -1,0 +1,70 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Joshua Belke — Senior Full Stack Developer</title>
+  <desc id="desc">A dark technical banner representing AI, drone systems, high-throughput platforms, and ecommerce.</desc>
+  <defs>
+    <linearGradient id="background" x1="54" y1="28" x2="1218" y2="346" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="0.52" stop-color="#0B1730"/>
+      <stop offset="1" stop-color="#071A22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="164" y1="66" x2="1102" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.52" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1048 180) rotate(180) scale(420 300)">
+      <stop stop-color="#2DD4BF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#94A3B8" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="1280" height="360" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="360" rx="24" fill="url(#background)"/>
+    <rect width="1280" height="360" fill="url(#grid)"/>
+    <rect width="1280" height="360" fill="url(#glow)"/>
+
+    <path d="M735 297C826 259 834 178 914 160C994 142 1022 234 1103 194C1151 170 1177 104 1245 83" stroke="url(#accent)" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="7 10"/>
+    <path d="M742 314C828 291 885 259 925 229C983 185 1027 101 1124 111C1180 117 1210 143 1280 116" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="26"/>
+
+    <g stroke="url(#accent)" stroke-width="2" filter="url(#softGlow)">
+      <path d="M960 112L1017 91L1074 112L1053 169L1017 197L981 169L960 112Z" stroke-opacity="0.55"/>
+      <path d="M1017 91V197M960 112L1053 169M1074 112L981 169" stroke-opacity="0.24"/>
+      <circle cx="1017" cy="91" r="5" fill="#38BDF8" stroke="none"/>
+      <circle cx="960" cy="112" r="4" fill="#818CF8" stroke="none"/>
+      <circle cx="1074" cy="112" r="4" fill="#2DD4BF" stroke="none"/>
+      <circle cx="981" cy="169" r="4" fill="#38BDF8" stroke="none"/>
+      <circle cx="1053" cy="169" r="4" fill="#818CF8" stroke="none"/>
+      <circle cx="1017" cy="197" r="5" fill="#2DD4BF" stroke="none"/>
+    </g>
+
+    <g transform="translate(1118 232)" stroke="#CBD5E1" stroke-opacity="0.55" stroke-width="2">
+      <path d="M0 12H25L37 0M74 12H49L37 0M0 12L12 25H25M74 12L62 25H49M29 8H45L49 29H25L29 8Z"/>
+      <circle cx="0" cy="12" r="7"/><circle cx="74" cy="12" r="7"/>
+    </g>
+
+    <g transform="translate(76 72)">
+      <rect x="0" y="0" width="7" height="72" rx="3.5" fill="url(#accent)"/>
+      <text x="38" y="55" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5">Joshua Belke</text>
+      <text x="39" y="98" fill="#CBD5E1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" font-weight="500" letter-spacing="0.5">SENIOR FULL STACK DEVELOPER</text>
+      <text x="39" y="154" fill="#94A3B8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19">Applied AI  /  Autonomous Systems  /  High-Throughput  /  Commerce</text>
+      <g transform="translate(39 194)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" font-weight="600">
+        <rect width="115" height="34" rx="17" fill="#38BDF8" fill-opacity="0.11" stroke="#38BDF8" stroke-opacity="0.35"/>
+        <text x="21" y="22" fill="#7DD3FC">ARCHITECT</text>
+        <rect x="127" width="94" height="34" rx="17" fill="#818CF8" fill-opacity="0.11" stroke="#818CF8" stroke-opacity="0.35"/>
+        <text x="148" y="22" fill="#A5B4FC">BUILD</text>
+        <rect x="233" width="86" height="34" rx="17" fill="#2DD4BF" fill-opacity="0.11" stroke="#2DD4BF" stroke-opacity="0.35"/>
+        <text x="253" y="22" fill="#5EEAD4">SHIP</text>
+      </g>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1279" height="359" rx="23.5" stroke="#94A3B8" stroke-opacity="0.13"/>
+  </g>
+</svg>
